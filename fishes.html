@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fishes for Adoption</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #6a1b9a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    .pets-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .pet-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pet-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .pet-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .pet-details {
+      padding: 15px;
+      text-align: center;
+    }
+    .pet-details h3 {
+      margin: 5px 0 15px;
+      font-size: 20px;
+      color: #6a1b9a;
+    }
+    .info-box {
+      background: rgba(106, 27, 154, 0.1);
+      border-radius: 6px;
+      padding: 8px;
+      margin: 5px 0;
+      font-size: 14px;
+      color: #444;
+    }
+    .adopt-btn {
+      display: block;
+      margin: 15px auto 20px;
+      padding: 10px 20px;
+      background: #6a1b9a;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+      text-decoration: none;
+      text-align: center;
+    }
+    .adopt-btn:hover {
+      background: #4a1269;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fishes Available for Adoption 🐠</h1>
+    <a href="other.html">⬅ Back to Other Animals</a>
+  </header>
+
+  <section class="pets-container">
+    <!-- Fish 1 -->
+    <div class="pet-card">
+      <img src="goldfish.jpeg" alt="Goldfish">
+      <div class="pet-details">
+        <h3>GOLDFISH</h3>
+        <div class="info-box"><strong>Location:</strong> Delhi</div>
+      </div>
+      <a href="goldfish.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 2 -->
+    <div class="pet-card">
+      <img src="betta.jpeg" alt="Betta">
+      <div class="pet-details">
+        <h3>BETTA</h3>
+        <div class="info-box"><strong>Location:</strong> Mumbai</div>
+      </div>
+      <a href="betta.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 3 -->
+    <div class="pet-card">
+      <img src="guppy.jpeg" alt="Guppy">
+      <div class="pet-details">
+        <h3>GUPPY</h3>
+        <div class="info-box"><strong>Location:</strong> Bangalore</div>
+      </div>
+      <a href="guppy.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 4 -->
+    <div class="pet-card">
+      <img src="angelfish.jpeg" alt="Angelfish">
+      <div class="pet-details">
+        <h3>ANGELFISH</h3>
+        <div class="info-box"><strong>Location:</strong> Chennai</div>
+      </div>
+      <a href="angelfish.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 5 -->
+    <div class="pet-card">
+      <img src="molly.jpeg" alt="Molly">
+      <div class="pet-details">
+        <h3>MOLLY</h3>
+        <div class="info-box"><strong>Location:</strong> Hyderabad</div>
+      </div>
+      <a href="molly.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 6 -->
+    <div class="pet-card">
+      <img src="platy.jpeg" alt="Platy">
+      <div class="pet-details">
+        <h3>PLATY</h3>
+        <div class="info-box"><strong>Location:</strong> Pune</div>
+      </div>
+      <a href="platy.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 7 -->
+    <div class="pet-card">
+      <img src="tetra.jpeg" alt="Tetra">
+      <div class="pet-details">
+        <h3>TETRA</h3>
+        <div class="info-box"><strong>Location:</strong> Kolkata</div>
+      </div>
+      <a href="tetra.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Fish 8 -->
+    <div class="pet-card">
+      <img src="cichlid.jpeg" alt="Cichlid">
+      <div class="pet-details">
+        <h3>CICHLID</h3>
+        <div class="info-box"><strong>Location:</strong> Jaipur</div>
+      </div>
+      <a href="cichlid.html" class="adopt-btn">Adopt Me</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Petfinder Redesign | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

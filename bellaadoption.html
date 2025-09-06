@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adoption Process - Petfinder</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { font-family: 'Nunito', sans-serif; background: #f9f9fb; }
+    .container { max-width: 800px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    h1 { color: #6a1b9a; margin-bottom: 1rem; }
+    form { display: flex; flex-direction: column; gap: 1rem; }
+    input, select, textarea, button { padding: 0.8rem; border-radius: 8px; border: 1px solid #ccc; font-size: 1rem; width: 100%; }
+    button { background: #7b1fa2; color: white; border: none; cursor: pointer; font-weight: 600; transition: background 0.3s; }
+    button:hover { background: #6a1b9a; }
+    .step { margin-top: 2rem; }
+    .step h2 { border-bottom: 2px solid #eee; padding-bottom: 0.5rem; margin-bottom: 1rem; color: #6a1b9a; }
+    .success-message { display: none; color: green; font-weight: 600; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="petName">Adopt Pet</h1>
+
+    <!-- Step 1: Collect User Details -->
+    <div class="step">
+      <h2>Step 1: Submit Your Details</h2>
+      <form id="adoptionForm">
+        <input type="text" name="fullname" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="address" placeholder="Address" required></textarea>
+        <select name="experience" required>
+          <option value="">Do you have prior pet experience?</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+        <button type="submit">Submit Details</button>
+      </form>
+      <div class="success-message" id="formSuccess">Details submitted successfully! Proceed to meet & greet.</div>
+    </div>
+
+    <!-- Step 2: Meet & Greet -->
+    <div class="step" id="meetStep" style="display:none;">
+      <h2>Step 2: Schedule Meet & Greet</h2>
+      <p>Our shelter will contact you to schedule a meeting with <span id="meetPet"></span>.</p>
+      <button id="continueBtn">Continue Adoption Process</button>
+    </div>
+
+    <!-- Step 3: Paperwork -->
+    <div class="step" id="paperworkStep" style="display:none;">
+      <h2>Step 3: Complete Paperwork</h2>
+      <p>After approval, complete adoption paperwork for <span id="paperPet"></span>.</p>
+      <button id="paymentBtn">Complete Payment</button>
+    </div>
+
+    <!-- Step 4: Payment -->
+    <div class="step" id="paymentStep" style="display:none;">
+      <h2>Step 4: Complete Payment</h2>
+      <p>Pay the adoption fee for <span id="payPet"></span>. You can pay online or at the shelter.</p>
+      <button id="finishBtn">Finalize Adoption</button>
+    </div>
+
+    <!-- Step 5: Bring Home -->
+    <div class="step" id="homeStep" style="display:none;">
+      <h2>Step 5: Take Your Pet Home</h2>
+      <p>Once paperwork and payment are complete, you can take <span id="homePet"></span> home and provide a loving environment!</p>
+    </div>
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const pet = urlParams.get('pet') || 'Pet';
+    document.getElementById('petName').innerText = `Adopt ${pet}`;
+    document.getElementById('meetPet').innerText = pet;
+    document.getElementById('paperPet').innerText = pet;
+    document.getElementById('payPet').innerText = pet;
+    document.getElementById('homePet').innerText = pet;
+
+    const form = document.getElementById('adoptionForm');
+    const formSuccess = document.getElementById('formSuccess');
+    const meetStep = document.getElementById('meetStep');
+    const paperworkStep = document.getElementById('paperworkStep');
+    const paymentStep = document.getElementById('paymentStep');
+    const homeStep = document.getElementById('homeStep');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const formData = new FormData(this);
+      const userData = {};
+      formData.forEach((value,key) => { userData[key]=value; });
+      console.log('User Details:', userData);
+      formSuccess.style.display = 'block';
+      meetStep.style.display = 'block';
+      this.querySelector('button').disabled = true;
+    });
+
+    document.getElementById('continueBtn').addEventListener('click', function(){
+      paperworkStep.style.display = 'block';
+      this.disabled = true;
+    });
+
+    document.getElementById('paymentBtn').addEventListener('click', function(){
+      paymentStep.style.display = 'block';
+      this.disabled = true;
+    });
+
+    document.getElementById('finishBtn').addEventListener('click', function(){
+      homeStep.style.display = 'block';
+      this.disabled = true;
+      alert(`Congratulations! You have completed the adoption process for ${pet}.`);
+    });
+  </script>
+
+</body>
+</html>

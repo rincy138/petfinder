@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cats for Adoption</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #6a1b9a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    .pets-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .pet-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pet-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .pet-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .pet-details {
+      padding: 15px;
+      text-align: center;
+    }
+    .pet-details h3 {
+      margin: 5px 0 15px;
+      font-size: 20px;
+      color: #6a1b9a;
+    }
+    .info-box {
+      background: rgba(106, 27, 154, 0.1);
+      border-radius: 6px;
+      padding: 8px;
+      margin: 5px 0;
+      font-size: 14px;
+      color: #444;
+    }
+    .adopt-btn {
+      display: block;
+      margin: 15px auto 20px;
+      padding: 10px 20px;
+      background: #6a1b9a;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .adopt-btn:hover {
+      background: #4a1269;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cats Available for Adoption 🐱</h1>
+    <a href="index.html">⬅ Back to Home</a>
+  </header>
+
+  <section class="pets-container">
+    <!-- Cat 1 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600" alt="Whiskers">
+      <div class="pet-details">
+        <h3>WHISKERS</h3>
+        <div class="info-box"><strong>Location:</strong> California</div>
+      </div>
+      <a href="whisker.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 2 -->
+    <div class="pet-card">
+      <img src="mittens.jpeg" alt="mittens">
+      <div class="pet-details">
+        <h3>MITTENS</h3>
+        <div class="info-box"><strong>Location:</strong> Texas</div>
+      </div>
+      <a href="mittens.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 3 -->
+    <div class="pet-card">
+      <img src="milo.jpeg" alt="Milo">
+      <div class="pet-details">
+        <h3>MILO</h3>
+        <div class="info-box"><strong>Location:</strong> Florida</div>
+      </div>
+      <a href="milo.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 4 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?w=600" alt="Cleo">
+      <div class="pet-details">
+        <h3>CLEO</h3>
+        <div class="info-box"><strong>Location:</strong> New York</div>
+      </div>
+      <a href="cleo.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 5 -->
+    <div class="pet-card">
+      <img src="simba.jpg" alt="Simba">
+      <div class="pet-details">
+        <h3>SIMBA</h3>
+        <div class="info-box"><strong>Location:</strong> Illinois</div>
+      </div>
+      <a href="simbaa.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 6 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600" alt="Nala">
+      <div class="pet-details">
+        <h3>NALA</h3>
+        <div class="info-box"><strong>Location:</strong> Ohio</div>
+      </div>
+      <a href="nala.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 7 -->
+    <div class="pet-card">
+      <img src="oliver.jpeg"alt="Oliver">
+      <div class="pet-details">
+        <h3>OLIVER</h3>
+        <div class="info-box"><strong>Location:</strong> Washington</div>
+      </div>
+      <a href="oliver.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 8 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?w=600" alt="Chloe">
+      <div class="pet-details">
+        <h3>CHLOE</h3>
+        <div class="info-box"><strong>Location:</strong> Oregon</div>
+      </div>
+      <a href="chloecats.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 9 -->
+    <div class="pet-card">
+      <img src="bell.jpeg" alt="Bella">
+      <div class="pet-details">
+        <h3>BELLA</h3>
+        <div class="info-box"><strong>Location:</strong> Michigan</div>
+      </div>
+      <a href="bellacats.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <!-- Cat 10 -->
+    <div class="pet-card">
+      <img src="tiger.jpeg" alt="Tiger">
+      <div class="pet-details">
+        <h3>TIGER</h3>
+        <div class="info-box"><strong>Location:</strong> Nevada</div>
+      </div>
+      <a href="tiger.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Petfinder Redesign | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

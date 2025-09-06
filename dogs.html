@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dogs for Adoption</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #6a1b9a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    .pets-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .pet-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pet-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .pet-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .pet-details {
+      padding: 15px;
+      text-align: center;
+    }
+    .pet-details h3 {
+      margin: 5px 0 15px;
+      font-size: 20px;
+      color: #6a1b9a;
+    }
+    .info-box {
+      background: rgba(106, 27, 154, 0.1); /* transparent purple */
+      border-radius: 6px;
+      padding: 8px;
+      margin: 5px 0;
+      font-size: 14px;
+      color: #444;
+    }
+    .adopt-btn {
+      display: block;
+      margin: 15px auto 20px;
+      padding: 10px 20px;
+      background: #6a1b9a;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .adopt-btn:hover {
+      background: #4a1269;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dogs Available for Adoption 🐶</h1>
+    <a href="index.html">⬅ Back to Home</a>
+  </header>
+
+  <section class="pets-container">
+    <!-- Dog 1 -->
+    <div class="pet-card">
+      <img src="buddy.jpeg" alt="Buddy the Labrador">
+      <div class="pet-details">
+        <h3>BUDDY</h3>
+        
+        <div class="info-box"><strong>Location:</strong> New York</div>
+      </div>
+   <a href="buddy.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 2 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=600" alt="Bella the Golden Retriever">
+      <div class="pet-details">
+        <h3>BELLA</h3>
+        
+        <div class="info-box"><strong>Location:</strong> Texas</div>
+      </div>
+    <a href="bella.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 3 -->
+    <div class="pet-card">
+      <img src="rocky.jpeg" alt="Rocky the Beagle">
+      <div class="pet-details">
+        <h3>ROCKY</h3>
+      
+        <div class="info-box"><strong>Location:</strong> Florida</div>
+      </div>
+      <a href="rocky.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 4 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600" alt="Daisy the Pug">
+      <div class="pet-details">
+        <h3>DAISY</h3>
+      
+        <div class="info-box"><strong>Location:</strong> Illinois</div>
+      </div>
+     <a href="daisy.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 5 -->
+    <div class="pet-card">
+      <img src="ch.jpeg" alt="Charlie the Husky">
+      <div class="pet-details">
+        <h3>CHARLIE</h3>
+        
+        <div class="info-box"><strong>Location:</strong> Washington</div>
+      </div>
+    <a href="charlie.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 6 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1525253086316-d0c936c814f8?w=600" alt="Cooper the Dalmatian">
+      <div class="pet-details">
+        <h3>COOPER</h3>
+       
+        <div class="info-box"><strong>Location:</strong> Michigan</div>
+      </div>
+      <a href="cooper.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 7 -->
+    <div class="pet-card">
+      <img src="luna.jpeg" alt="Luna the Shih Tzu">
+      <div class="pet-details">
+        <h3>LUNA</h3>
+      
+        <div class="info-box"><strong>Location:</strong> Colorado</div>
+      </div>
+      <a href="luna.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 8 -->
+    <div class="pet-card">
+      <img src="jack.jpeg" alt="Jack the Rottweiler">
+      <div class="pet-details">
+        <h3>JACK</h3>
+        
+        <div class="info-box"><strong>Location:</strong> Georgia</div>
+      </div>
+      <a href="jack.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 9 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?w=600" alt="Rosie the Cocker Spaniel">
+      <div class="pet-details">
+        <h3>ROSIE</h3>
+      
+        <div class="info-box"><strong>Location:</strong> Ohio</div>
+      </div>
+      <a href="rosie.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 10 -->
+    <div class="pet-card">
+      <img src="teddy.jpeg" alt="Teddy the Border Collie">
+      <div class="pet-details">
+        <h3>TEDDY</h3>
+        
+        <div class="info-box"><strong>Location:</strong> Oregon</div>
+      </div>
+      <a href="teddy.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 11 -->
+    <div class="pet-card">
+      <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600" alt="Bailey the Chihuahua">
+      <div class="pet-details">
+        <h3>BAILEY</h3>
+        
+        <div class="info-box"><strong>Location:</strong> Nevada</div>
+      </div>
+    <a href="bailey.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 12 -->
+    <div class="pet-card">
+      <img src="oscar.jpeg" alt="Oscar the Bulldog">
+      <div class="pet-details">
+        <h3>OSCAR</h3>
+     
+        <div class="info-box"><strong>Location:</strong> Missouri</div>
+      </div>
+    <a href="oscar.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+
+    <!-- Dog 13 -->
+    <div class="pet-card">
+      <img src="chloe.jpeg" alt="Chloe the Pomeranian">
+      <div class="pet-details">
+        <h3>CHLOE</h3>
+    
+        <div class="info-box"><strong>Location:</strong> Virginia</div>
+      </div>
+      <a href="chloe.html" class="adopt-btn">Adopt Me</a>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Petfinder Redesign | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Adopt Jack - Petfinder</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style> .container{max-width:700px;margin:2rem auto;background:white;padding:2rem;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.08)} .pet-photo img{max-width:100%;border-radius:12px} label{display:block;margin:1rem 0 0.5rem;font-weight:600} input,textarea,select{width:100%;padding:.8rem;border-radius:8px;border:1px solid #ccc;margin-bottom:1rem} .btn{background:#7b1fa2;color:#fff;border:none;padding:.8rem 1.5rem;border-radius:8px;cursor:pointer;font-weight:700} .btn:hover{background:#6a1b9a} .hidden{display:none} </style>
+</head>
+<body>
+  <div class="container">
+    <div id="step1">
+      <h1>Meet Jack</h1>
+      <div class="pet-photo"><img src="jack.jpeg" alt="Jack"></div>
+      <p><strong>Breed:</strong> Rottweiler</p>
+      <p><strong>Age:</strong> 3 Years</p>
+      <p><strong>Gender:</strong> Male</p>
+      <p><strong>Location:</strong> Georgia</p>
+      <p><strong>Health:</strong> Vaccinated, Neutered</p>
+      <p>Jack is loyal and protective; ideal for experienced owners who can provide firm, positive training.</p>
+      <button class="btn" onclick="goToStep(2)">Start Adoption Process</button>
+    </div>
+
+    <div id="step2" class="hidden">
+      <h2>Adoption Application</h2>
+      <label>Full Name</label><input id="name">
+      <label>Email</label><input id="email" type="email">
+      <label>Phone</label><input id="phone">
+      <label>Address</label><textarea id="address" rows="3"></textarea>
+      <label>Prior pet experience?</label><select id="experience"><option value="">Select</option><option>Yes</option><option>No</option></select>
+      <button class="btn" onclick="submitForm()">Continue to Payment</button>
+    </div>
+
+    <div id="step3" class="hidden">
+      <h2>Complete Payment</h2>
+      <p>Adoption Fee for <strong>Jack</strong>: <strong>₹4,500</strong></p>
+      <label>Enter your UPI ID</label><input id="upi" placeholder="example@upi">
+      <button class="btn" onclick="completeUPI('jack.upi@upi',4500)">Pay Now with UPI</button>
+    </div>
+
+    <div id="step4" class="hidden">
+      <h2>🎉 Adoption Successful!</h2>
+      <p>Thank you for adopting Jack. Shelter will reach out shortly.</p>
+    </div>
+  </div>
+
+  <script>
+    function goToStep(n){ document.querySelectorAll(".container > div").forEach(d=>d.classList.add("hidden")); document.getElementById("step"+n).classList.remove("hidden"); window.scrollTo(0,0); }
+    function submitForm(){ if(!document.getElementById('name').value.trim()){ alert('Enter name'); return } goToStep(3); }
+    function completeUPI(id,fee){ if(!document.getElementById('upi').value.trim()){ alert('Enter UPI'); return } console.log('UPI',id,fee); goToStep(4); }
+  </script>
+</body>
+</html>

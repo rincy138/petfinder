@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pet Care Resources</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #6a1b9a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    main {
+      flex: 1;
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .resource-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .resource-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .resource-box h2 {
+      color: #6a1b9a;
+      margin-top: 0;
+    }
+    ul {
+      margin: 10px 0 0 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #eee;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🐾 Pet Care Resources</h1>
+  </header>
+
+  <main>
+    <div class="resource-box">
+      <h2>Pet Care Guides</h2>
+      <ul>
+        <li>Dog care basics: food, exercise, and grooming</li>
+        <li>Cat care basics: litter, scratching, and play</li>
+        <li>Special care tips for birds, fish, and rabbits</li>
+      </ul>
+    </div>
+
+    <div class="resource-box">
+      <h2>Training & Behavior</h2>
+      <ul>
+        <li>House training your pet</li>
+        <li>Managing barking or meowing</li>
+        <li>How to socialize your pet with others</li>
+      </ul>
+    </div>
+
+    <div class="resource-box">
+      <h2>Health & Wellness</h2>
+      <ul>
+        <li>Vaccination schedules for pets</li>
+        <li>Signs of common illnesses</li>
+        <li>First-aid tips for emergencies</li>
+      </ul>
+    </div>
+
+    <div class="resource-box">
+      <h2>Adoption Tips</h2>
+      <ul>
+        <li>How to prepare your home for a new pet</li>
+        <li>Things to know before adopting</li>
+        <li>Checklist for responsible pet ownership</li>
+      </ul>
+    </div>
+
+    <div class="resource-box">
+      <h2>Emergency Contacts</h2>
+      <ul>
+        <li>📞 Local veterinary clinics</li>
+        <li>🐶 Animal rescue & helplines</li>
+        <li>🏥 24/7 emergency pet hospitals</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Petfinder Redesign | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
